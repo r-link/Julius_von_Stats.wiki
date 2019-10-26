@@ -3,6 +3,8 @@
 
 * [R for Data Science (Hadley Wickham & Garrett Grolemund, 2017)](https://r4ds.had.co.nz/) - *Great book for everyone who wants to use the `tidyverse` to start data wrangling with R*
 
+* [(German) course materials for a beginner's level R workshop by the amazing Kerstin Pierick](https://github.com/KerstinPierick/RWorkshop) - *...some of the exercises might seem familiar...*
+
 * [BES Guide to Reproducible Code in Ecology and Evolution (British Ecological Society)](https://www.britishecologicalsociety.org/wp-content/uploads/2017/12/guide-to-reproducible-code.pdf) - *Very nice little booklet that explains a consistent workflow with Rstudio and Github*
 
 * [Happy Git with R (Jenny Bryan, the STAT 545 TAs, Jim Hester)](https://happygitwithr.com/) - *introduction to Git/GitHub for R users*
